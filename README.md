@@ -72,3 +72,10 @@ The [docs](docs/README.md) folder (a docsify site): overview,
 the specification, configuration, how the driver works, the CANAL API,
 building, testing and connecting real hardware. `man vscpl1drv-rs485` after
 installing.
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl1drv-rs485.pdf](https://github.com/grodansparadis/vscpl1drv-rs485/releases/download/docs-latest/vscpl1drv-rs485.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).

@@ -40,3 +40,6 @@ CMakeCache.txt
 CMakeFiles/
 CPackConfig.cmake
 CPackSourceConfig.cmake
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscpl1drv-rs485.pdf
