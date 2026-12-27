@@ -23,11 +23,11 @@ if(NOT CMAKE_VERSION VERSION_LESS "3.24")
   list(APPEND _vscp_options DOWNLOAD_EXTRACT_TIMESTAMP TRUE)
 endif()
 
-# grodansparadis/vscp @ d75d4f5c6c097a1dca841b63727c79c522b701ce (master)
+# grodansparadis/vscp @ b77097bc44cb4b210497d453f82ad177edae2f62 (master)
 FetchContent_Declare(
   vscp
-  URL https://codeload.github.com/grodansparadis/vscp/tar.gz/d75d4f5c6c097a1dca841b63727c79c522b701ce
-  URL_HASH SHA256=709763c16c995b65787e72947f9c3f45a03a404c708286c7cad00b53dcaedbb5
+  URL https://codeload.github.com/grodansparadis/vscp/tar.gz/b77097bc44cb4b210497d453f82ad177edae2f62
+  URL_HASH SHA256=c01641ab0b1507a8631e4251d1d88369169508de71dc08311d5e6dd86d3d7b02
   ${_vscp_options}
 )
 
