@@ -8,6 +8,8 @@
 [![Windows](https://github.com/grodansparadis/vscpl1drv-rs485/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl1drv-rs485/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-rs485/>
+
 A VSCP Level I (CANAL) driver for RS-485 and RS-422: the **master** of
 [VSCP Level I over RS-485/RS-422](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_level_i_over_rs-485_rs-422).
 It polls the nodes on a segment for events, finds new nodes, notices nodes

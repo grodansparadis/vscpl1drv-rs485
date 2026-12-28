@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Rewritten as the full master of "VSCP Level I over RS-485/RS-422" (VSCP specification), on the structure of vscpl1drv-template: polling of the nodes, NO_EVENTS, start-up scan and discovery of new nodes spread over the polling rounds, lost nodes after missed polls, events from nodes (also those for other nodes) to the host, events from the host to every active node or to the node a Level I protocol event names, optional broadcast address
 - Protocol core in plain C (`src/vscp-rs485.c`): frames, CRC-8/MAXIM-DOW (or 0x07), a character receiver with resynchronisation on the address marker; shared with vscpl2drv-rs485
