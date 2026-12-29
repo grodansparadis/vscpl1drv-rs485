@@ -2,11 +2,13 @@ name: Raspberry Pi armhf
 
 on:
   push:
+    branches: ['**'] # Tags are built by release.yml
   pull_request:
   workflow_dispatch:
+  workflow_call: # From release.yml
 
 concurrency:
-  group: build-raspberry-pi-armhf-${{ github.ref }}
+  group: build-raspberry-pi-armhf-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -35,12 +37,15 @@ jobs:
             bash -euc '
               apt-get update
               DEBIAN_FRONTEND=noninteractive apt-get install -y \
-                build-essential cmake git python3 pandoc ca-certificates
+                build-essential cmake file git python3 pandoc ca-certificates
               cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
               cmake --build build --parallel "$(nproc)"
               ctest --test-dir build --output-on-failure
               DESTDIR=/src/staging cmake --install build
               tar -C /src/staging -czf /src/vscpl1drv-rs485-linux-armhf.tar.gz .
+              # The Debian package (dpkg-shlibdeps finds its Depends)
+              (cd build && cpack -G DEB)
+              cp build/*.deb /src/
             '
 
       - name: Write SHA256SUMS
@@ -50,6 +55,7 @@ jobs:
         run: |
           bash "${GITHUB_WORKSPACE//\\//}/.github/scripts/write-sha256sums.sh" "SHA256SUMS-vscpl1drv-rs485-linux-armhf" <<'SHA256SUMS_PATTERNS'
           vscpl1drv-rs485-linux-armhf.tar.gz
+          *.deb
           SHA256SUMS_PATTERNS
 
       - uses: actions/upload-artifact@v7
@@ -57,5 +63,6 @@ jobs:
           name: vscpl1drv-rs485-linux-armhf
           path: |
             vscpl1drv-rs485-linux-armhf.tar.gz
+            *.deb
             ${{ steps.sha256sums.outputs.file }}
           if-no-files-found: error

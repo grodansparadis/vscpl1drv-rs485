@@ -5,8 +5,10 @@ Add each change under **Unreleased** when it is made. When a release is
 tagged, rename **Unreleased** to the version and date, and start a new
 **Unreleased** section above it.
 
-## Unreleased
+## v26.12.5 - 2026-12-29
 
+- Packages: a Debian package for amd64, arm64 and armhf (Raspberry Pi), built in Debian bookworm, also in the VSCP apt repository, https://apt.vscp.org
+- CI: a version tag makes the release, with the changes, all packages and their checksums, and the PDF manual (`.github/workflows/release.yml`; run by hand it is a dry run)
 - Docs: link to the documentation at the top of the README
 - vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Rewritten as the full master of "VSCP Level I over RS-485/RS-422" (VSCP specification), on the structure of vscpl1drv-template: polling of the nodes, NO_EVENTS, start-up scan and discovery of new nodes spread over the polling rounds, lost nodes after missed polls, events from nodes (also those for other nodes) to the host, events from the host to every active node or to the node a Level I protocol event names, optional broadcast address
