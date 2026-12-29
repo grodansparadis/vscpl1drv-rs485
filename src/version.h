@@ -25,10 +25,10 @@
 
 #define DRIVER_VERSION_YEAR  26
 #define DRIVER_VERSION_MONTH 12
-#define DRIVER_VERSION_PATCH 5
+#define DRIVER_VERSION_PATCH 6
 
-#define DRIVER_VERSION_STR   "26.12.5"
-#define DRIVER_VERSION       0x1A0C0005UL
+#define DRIVER_VERSION_STR   "26.12.6"
+#define DRIVER_VERSION       0x1A0C0006UL
 
 #define DRIVER_VERSION_CODE(year, month, patch) (((unsigned long) (year) << 24) | ((unsigned long) (month) << 16) | (patch))
 
