@@ -145,4 +145,4 @@ The source code and the documentation:
 
 # COPYRIGHT
 
-Copyright 2000-2026 Åke Hedman, Grodans Paradis AB. MIT license.
+Copyright 2000-2027 Åke Hedman, Grodans Paradis AB. MIT license.

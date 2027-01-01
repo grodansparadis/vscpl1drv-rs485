@@ -12,7 +12,7 @@
 //
 // This file is part of the VSCP (https://www.vscp.org)
 // SPDX-License-Identifier: MIT
-// Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB <info@grodansparadis.com>
+// Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB <info@grodansparadis.com>
 //
 
 #ifdef _WIN32
